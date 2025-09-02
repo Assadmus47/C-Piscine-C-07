@@ -6,12 +6,12 @@
 /*   By: mkacemi <mkacemi@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/27 14:49:57 by mkacemi           #+#    #+#             */
-/*   Updated: 2025/09/02 18:39:57 by mkacemi          ###   ########.fr       */
+/*   Updated: 2025/09/02 18:43:11 by mkacemi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
-#include <stdio.h>
+//#include <stdio.h>
 //#include <unistd.h>
 
 int	ft_strlen(char *str)
